@@ -1,0 +1,45 @@
+/*El punto significa que es una clase*/
+.box {
+    background-color: lightblue; /*Color de fondo*/
+    width: 300px; /*Ancho del cuadro*/
+    /*padding: 20px; /*Espaciado interno, espacio entre el borde y el contenido, solo de arriba y abajo*/
+    /*padding-left: 20px; /*Espaciado interno, espacio entre el borde y el contenido, solo de la izquierda*/
+    padding: 10px 30px; /*Espaciado interno, espacio entre el borde y el contenido, arriba y abajo 20px, izquierda y derecha 10px*/
+   /*padding: 10px 20px 30px 40px; /*Espaciado interno, espacio entre el borde y el contenido, arriba 10px, derecha 20px, abajo 30px, izquierda 40px*/
+   border: 10px solid lightseagreen; /*Borde del marco de 30px de grosor, estilo sólido y color*/
+}
+
+/*El espacio entre el nombre de la clase y el elemento indica que es un elemento hijo*/
+.box h1 {
+    background-color: gray; /*Color de fondo*/
+}
+
+.margin {
+    margin: 20px; /*Espaciado externo, separa los elementos entre si, solo de arriba y abajo*/
+
+}
+
+.margin2 {
+    margin: 40px; /*Espaciado externo, separa los elementos entre si, arriba y abajo 20px, izquierda y derecha 10px*/
+}
+
+.contenedor {
+    background-color: lightgray; /*Color de fondo*/
+    height: 100vh; /*Altura del contenedor*/
+    display: flex; /*Tipo de display*/
+    flex-direction: column; /*Dirección de los elementos dentro del contenedor*/
+    justify-content: center; /*Alineación vertical de los elementos dentro del contenedor*/
+    align-items: center; /*Alineación horizontal de los elementos dentro del contenedor*/
+}
+
+.grid {
+    background-color: lightpink; /*Color de fondo*/
+    height: 100vh; /*Altura del contenedor*/
+    display: grid; /*Tipo de display*/
+    grid-template-columns: auto auto auto auto; /*Número de columnas lay out*/
+
+}
+
+.item:nth-child(even) { /*Selecciona los elementos hijos pares*/
+    background-color: lightcoral; /*Color de fondo*/
+}
