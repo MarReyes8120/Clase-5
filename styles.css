@@ -42,4 +42,5 @@
 
 .item:nth-child(even) { /*Selecciona los elementos hijos pares*/
     background-color: lightcoral; /*Color de fondo*/
+    grid-column: span 2; /*Ocupa dos columnas*/
 }
